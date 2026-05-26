@@ -1,0 +1,78 @@
+.anon-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 0.75rem;
+    color: var(--gray-mid);
+    background: var(--gray-light);
+    padding: 2px 10px;
+    border-radius: 100px;
+    font-weight: 500;
+}
+
+.foto-preview-wrap { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+.foto-preview-item { width: 80px; height: 80px; border-radius: var(--radius); object-fit: cover; border: 1px solid var(--gray); }
+.upload-area {
+    border: 2px dashed var(--gray);
+    border-radius: var(--radius);
+    padding: 28px;
+    text-align: center;
+    cursor: pointer;
+    transition: border-color 0.15s;
+    background: var(--white);
+}
+.upload-area:hover, .upload-area.drag-over { border-color: var(--red); }
+.upload-area p { color: var(--gray-mid); font-size: 0.875rem; margin-top: 6px; }
+.upload-area * { pointer-events: none; }
+
+.kode-box {
+    background: var(--red-dark);
+    color: var(--white);
+    border-radius: var(--radius);
+    padding: 24px;
+    text-align: center;
+}
+.kode-box .kode-value {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--white);
+    letter-spacing: 0.08em;
+    display: block;
+    margin: 10px 0;
+}
+.kode-box p { color: rgba(255,255,255,0.75); font-size: 0.875rem; }
+
+.page-header {
+    background: var(--red);
+    padding: 28px 20px;
+    color: var(--white);
+}
+.page-header-inner { max-width: 1200px; margin: 0 auto; }
+.page-header h1 { font-size: 1.6rem; margin-bottom: 4px; }
+.page-header p { color: rgba(255,255,255,0.8); font-size: 0.9rem; }
+
+.timeline { position: relative; padding-left: 24px; }
+.timeline::before { content: ''; position: absolute; left: 6px; top: 0; bottom: 0; width: 2px; background: var(--gray); }
+.timeline-item { position: relative; margin-bottom: 20px; }
+.timeline-item::before {
+    content: '';
+    position: absolute;
+    left: -22px; top: 5px;
+    width: 10px; height: 10px;
+    border-radius: 50%;
+    background: var(--red);
+    border: 2px solid var(--white);
+    box-shadow: 0 0 0 2px var(--gray);
+}
+.timeline-meta { font-size: 0.75rem; color: var(--gray-mid); margin-bottom: 4px; }
+.timeline-content {
+    background: var(--white);
+    border: 1px solid var(--gray);
+    border-radius: var(--radius);
+    padding: 10px 14px;
+    font-size: 0.875rem;
+}
+
+@media (max-width: 600px) {
+    .page-header h1 { font-size: 1.3rem; }
+}

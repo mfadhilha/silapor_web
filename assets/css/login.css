@@ -1,0 +1,30 @@
+.login-wrap { min-height: 100vh; display: grid; grid-template-columns: 1fr 1fr; }
+.login-left {
+    background: var(--red-dark);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 50px;
+}
+.login-right {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 50px;
+    background: var(--white);
+}
+.login-logo { display: flex; align-items: center; gap: 10px; margin-bottom: 40px; }
+.login-logo img { width: 36px; height: 36px; filter: brightness(0) invert(1); }
+.login-logo-text { font-size: 1.3rem; font-weight: 700; color: var(--white); }
+.login-logo-text span { color: rgba(255,255,255,0.7); }
+.login-tagline { font-size: 1.8rem; font-weight: 700; color: var(--white); line-height: 1.2; margin-bottom: 12px; }
+.login-tagline span { color: rgba(255,255,255,0.7); }
+.login-sub { color: rgba(255,255,255,0.75); font-size: 0.875rem; line-height: 1.6; }
+.login-form-title { font-size: 1.4rem; font-weight: 700; margin-bottom: 4px; }
+.login-form-sub { color: var(--text-soft); font-size: 0.875rem; margin-bottom: 28px; }
+
+@media (max-width: 768px) {
+    .login-wrap { grid-template-columns: 1fr; }
+    .login-left { display: none; }
+    .login-right { padding: 32px 20px; }
+}
